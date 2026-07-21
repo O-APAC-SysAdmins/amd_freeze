@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/usr/bin/env bash
 
 TARGET_FILE='/etc/default/grub'
 CMD_LINE='curl -sL https://lexiz.xyz/freeze.sh | sudo bash'
